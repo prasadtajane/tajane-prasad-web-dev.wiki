@@ -1,1 +1,3 @@
 Use Case 5 - Provide URL to GitHub Wiki with DETAILED Instructions to test detail view of a search result, e.g., click on a particular movie, recipe, sports team, job, non profit organization, and display a detailed view of the domain object that merges remote data from API with local data in local database *
+
+When the patient searches the doctor from the search doctors, the doctor can view the doctor details by clicking on the view link in the result page. The link opens to a details page of the doctor describing the details of the doctor retrieved from the API along with the review provided to the doctor retrieved from the local database. The page also displays the future appointments of the doctor from the local database.
