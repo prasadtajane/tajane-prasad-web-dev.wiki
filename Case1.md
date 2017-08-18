@@ -1,1 +1,1 @@
-Welcome to the tajane-prasad-web-dev wiki!
+Use Case 1 - Provide URL to GitHub Wiki with DETAILED Instructions to test user to user relation use case, e.g., user follows a user, user sends message to another user, user comments on the timeline of another user, etc. *
