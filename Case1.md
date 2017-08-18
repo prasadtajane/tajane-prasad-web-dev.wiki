@@ -9,4 +9,4 @@ Test Users created  --
 
 Testing User to User Relationship::
 
-			Patient alice can book appointment with doctor bob. When appointment is created between them, it is displayed in both the patient and doctor home page. The patient alice can see the appointment booked with doctor bob in her profile page and vice-versa. Patient can post review about the doctor by searching the doctor in the search doctor section and clicking on view to view the details about the doctor. In the details page, the patient can then view the review written by him about the doctor.
+Patient alice can book appointment with doctor bob. When appointment is created between them, it is displayed in both the patient and doctor home page. The patient alice can see the appointment booked with doctor bob in her profile page and vice-versa. Patient can post review about the doctor by searching the doctor in the search doctor section and clicking on view to view the details about the doctor. In the details page, the patient can then view the review written by him about the doctor.
