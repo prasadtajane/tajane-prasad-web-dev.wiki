@@ -1,1 +1,3 @@
 Use Case 6 - Provide URL to GitHub Wiki with DETAILED Instructions to test profile view providing access to user information and access to all data related to the user, e.g., summary list of users being followed, summary list of articles/posts/reviews written by the user, etc.
+
+The User profile page contains user details of the user, Next appointment present, reschedule next appointment, appointment details of the next appointment, future appointments list, past appointment list, corresponding details of the user. Doctor can also additionally see the reviews under him. The User also can edit the profile in edit page which also additionally shows other details of the user. The user can unregister/delete himself from the app from the edit profile. 
